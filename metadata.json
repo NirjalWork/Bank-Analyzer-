@@ -1,0 +1,6 @@
+{
+  "name": "Bank Statement Analytics",
+  "description": "A professional fintech dashboard for bank statement analysis with automatic parser detection, interactive charts, party profiling, smart analytics, and AI-like financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
